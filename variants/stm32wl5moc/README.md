@@ -13,7 +13,7 @@ The default pins match ST's **B-WL5M-SUBG1** board. For a custom carrier board, 
 | TX power | 22 dBm (high-power path; the low-power path is used at 14 dBm or below) | `LORA_TX_POWER` |
 | Radio preset | USA/Canada: 910.525 MHz, SF7, BW 62.5, CR5 | `LORA_FREQ`, `LORA_SF`, `LORA_BW`, `LORA_CR` |
 
-These are only first-boot defaults. Every node on a mesh must use the same frequency, bandwidth, spreading factor and coding rate. Change them on a running node with the CLI (`set radio …` or `set freq …`) or in the companion app.
+These are only first-boot defaults. Every node on a mesh must use the same frequency, bandwidth, spreading factor and coding rate. Change them on a running node with the CLI (`set radio 910.525,62.5,7,5`) or in the companion app.
 
 The radio settings below are fixed by the module itself:
 
