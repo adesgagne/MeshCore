@@ -28,6 +28,7 @@ The radio settings below are fixed by the module itself:
 | `stm32wl5moc_companion_radio_usb` | Companion radio over serial |
 | `stm32wl5moc_room_server` | Room server |
 | `stm32wl5moc_kiss_modem` | KISS modem |
+| `stm32wl5moc_lowpower_node` | Battery node driven by a host MCU over UART, sleeping in Stop2 between messages ([examples/lowpower_node](../../examples/lowpower_node/README.md)) |
 
 ```sh
 pio run -e stm32wl5moc_repeater

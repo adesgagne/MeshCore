@@ -37,6 +37,9 @@ public:
 
   void begin() override;
   virtual void powerOff() { _radio->sleep(); }
+  // Put the radio to sleep between bursts of activity (low-power nodes). Unlike powerOff(),
+  // the wrapper is marked idle, so the next loop()/recvRaw() wakes it and restarts receive.
+  void sleep();
   int recvRaw(uint8_t* bytes, int sz) override;
   uint32_t getEstAirtimeFor(int len_bytes) override;
   bool startSendRaw(const uint8_t* bytes, int len) override;
