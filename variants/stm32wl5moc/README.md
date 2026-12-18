@@ -11,9 +11,9 @@ The default pins match ST's **B-WL5M-SUBG1** board. For a custom carrier board, 
 | Serial port | USART2, TX on PA2 and RX on PA3, 115200 baud | `PIN_SERIAL_TX`, `PIN_SERIAL_RX` |
 | Battery reading | off | `PIN_VBAT_READ`, `ADC_MULTIPLIER` |
 | TX power | 22 dBm (high-power path; the low-power path is used at 14 dBm or below) | `LORA_TX_POWER` |
-| Frequency | 915.0 MHz (North America); the bandwidth, spreading factor and coding rate stay at MeshCore's defaults | `LORA_FREQ` |
+| Radio preset | USA/Canada: 910.525 MHz, SF7, BW 62.5, CR5 | `LORA_FREQ`, `LORA_SF`, `LORA_BW`, `LORA_CR` |
 
-The frequency is only the first-boot default. Every node on a mesh must use the same frequency, bandwidth, spreading factor and coding rate. MeshCore's FAQ recommends 910.525 MHz, SF7, BW 62.5, CR5 for USA/Canada. Change them on a running node with the CLI (`set freq …`) or in the companion app.
+These are only first-boot defaults. Every node on a mesh must use the same frequency, bandwidth, spreading factor and coding rate. Change them on a running node with the CLI (`set radio …` or `set freq …`) or in the companion app.
 
 The radio settings below are fixed by the module itself:
 
